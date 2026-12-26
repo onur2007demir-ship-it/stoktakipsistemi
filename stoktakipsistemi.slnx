@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="proje.sts/proje.sts.csproj" />
+  <Project Path="stoktakipsistemi/stoktakipsistemi.csproj" />
+</Solution>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="proje.sts.depo">
+    <Position X="3" Y="1.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAgQAIAAAAAAAAAAAAAAICCAAAAAAgAQAAAAQAAAAAA=</HashCode>
+      <FileName>depo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="proje.sts.Irsaliye">
+    <Position X="5.25" Y="1.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQIAAAAAIAAACAAAAAAAAACAAIFAAAAAAAAAA=</HashCode>
+      <FileName>Irsaliye.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="proje.sts.VeriDeposu">
+    <Position X="7.25" Y="1.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAA=</HashCode>
+      <FileName>VeriDeposu.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
